@@ -1,0 +1,78 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid == $uid",
+        ".write": "auth != null && auth.uid == $uid"
+      }
+    },
+
+    "admissionNumbers": {
+      "$id": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    },
+
+    "staffNumbers": {
+      "$id": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    },
+
+    "queues": {
+      "$queueId": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    },
+
+    "queueSettings": {
+      "$deptKey": {
+        ".read": "auth != null",
+        ".write": "auth != null && (root.child('users').child(auth.uid).child('role').val() == 'staff' || root.child('users').child(auth.uid).child('role').val() == 'admin')"
+      }
+    },
+
+    "queueHistory": {
+      "$studentId": {
+        ".read": "auth != null && (auth.uid == $studentId || root.child('users').child(auth.uid).child('role').val() == 'staff')",
+        ".write": "auth != null && (auth.uid == $studentId || root.child('users').child(auth.uid).child('role').val() == 'staff')",
+        ".delete": "auth != null && (auth.uid == $studentId || root.child('users').child(auth.uid).child('role').val() == 'staff')"
+      },
+
+      "byDept": {
+        "$deptKey": {
+          ".read": "auth != null && root.child('users').child(auth.uid).child('role').val() == 'staff'",
+          ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() == 'staff'",
+          ".delete": "auth != null && root.child('users').child(auth.uid).child('role').val() == 'staff'"
+        }
+      }
+    },
+
+    "reports": {
+      "$deptKey": {
+        ".read": "auth != null",
+        ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() == 'staff'"
+      }
+    },
+
+    "systemStatus": {
+      "$deptKey": {
+        ".read": "auth != null",
+        ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() == 'staff'"
+      }
+    },
+
+    "chats": {
+      "$chatId": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    }
+  }
+}

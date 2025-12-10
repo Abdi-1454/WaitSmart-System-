@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "879446803295",
+    "firebase_url": "https://digital-queue-management-5bd74-default-rtdb.firebaseio.com",
+    "project_id": "digital-queue-management-5bd74",
+    "storage_bucket": "digital-queue-management-5bd74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879446803295:android:57fab12773069679d06cea",
+        "android_client_info": {
+          "package_name": "com.example.waitsmart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtOTeBFn0ASGejAlkz4tRkTrIfbCJTbcc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

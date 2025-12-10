@@ -1,0 +1,43 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // ⚠️ TEMPORARY ULTRA-PERMISSIVE RULES FOR TESTING
+    // Allows all authenticated users to read/write everything
+    // USE ONLY FOR DEBUGGING - REPLACE WITH PRODUCTION RULES AFTER TESTING
+    
+    match /{document=**} {
+      allow read, write: if request.auth != null;
+    }
+    
+    /* PRODUCTION RULES (COMMENTED OUT FOR TESTING):
+    
+    // Allow staff to manage their department queues
+    match /departments/{department} {
+      allow read, write: if request.auth != null;
+    }
+    
+    // Allow staff to read/write queue data
+    match /queue/{queueId} {
+      allow read, write: if request.auth != null;
+    }
+    
+    // Allow staff to read/write queue history
+    match /queueHistory/{historyId} {
+      allow read, write: if request.auth != null;
+    }
+    
+    // Allow staff to read/write efficiency reports
+    match /reports/{reportId} {
+      allow read, write: if request.auth != null;
+    }
+    
+    // Users can only access their own data
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    */
+  }
+}
+

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#64B5F6</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#03A9F4</color>
+    <color name="secondary_dark">#0288D1</color>
+    
+    <!-- Background Colors - Light Theme -->
+    <color name="background">#F8F9FA</color>
+    <color name="background_light">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#FAFAFA</color>
+    <color name="overlay_light">#B3F8F9FA</color>
+    
+    <!-- Text Colors - Light Theme -->
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_background">#333333</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="success_light">#E8F5E9</color>
+    <color name="warning">#FF9800</color>
+    <color name="warning_light">#FFF3E0</color>
+    <color name="error">#F44336</color>
+    <color name="error_light">#FFEBEE</color>
+    <color name="info">#2196F3</color>
+    <color name="info_light">#E3F2FD</color>
+    
+    <!-- Queue Status Colors -->
+    <color name="status_waiting">#FF9800</color>
+    <color name="status_served">#4CAF50</color>
+    <color name="status_rejected">#F44336</color>
+    
+    <!-- Card Colors -->
+    <color name="card_background">#FAFAFA</color>
+    <color name="card_elevation">#E0E0E0</color>
+    
+    <!-- Outline/Border Colors -->
+    <color name="outline">#E0E0E0</color>
+    <color name="on_surface">#333333</color>
+    
+    <!-- Legacy Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_500">#6200EE</color>
+</resources>

@@ -1,0 +1,216 @@
+{
+  "users": {
+    "admin001": {
+      "uid": "admin001",
+      "email": "admin@example.com",
+      "role": "admin",
+      "userType": "admin",
+      "department": "Admission Office",
+      "fullName": "Admin User",
+      "createdAt": 1732444800
+    },
+    "jarsoroba95": {
+      "uid": "jarsoroba95",
+      "email": "jarsoroba95@gmail.com",
+      "role": "staff",
+      "userType": "staff",
+      "department": "ICT",
+      "fullName": "Staff User",
+      "createdAt": 1732444809
+    },
+    "staff_admission": {
+      "uid": "staff_admission",
+      "email": "admission.staff@example.com",
+      "role": "staff",
+      "userType": "staff",
+      "department": "Admission Office",
+      "fullName": "Admission Staff",
+      "createdAt": 1732444801
+    },
+    "staff_ict": {
+      "uid": "staff_ict",
+      "email": "ict.staff@example.com",
+      "role": "staff",
+      "userType": "staff",
+      "department": "ICT",
+      "fullName": "ICT Staff",
+      "createdAt": 1732444802
+    },
+    "staff_finance": {
+      "uid": "staff_finance",
+      "email": "finance.staff@example.com",
+      "role": "staff",
+      "userType": "staff",
+      "department": "Student Finance",
+      "fullName": "Finance Staff",
+      "createdAt": 1732444803
+    },
+    "staff_library": {
+      "uid": "staff_library",
+      "email": "library.staff@example.com",
+      "role": "staff",
+      "userType": "staff",
+      "department": "Library",
+      "fullName": "Library Staff",
+      "createdAt": 1732444804
+    },
+    "staff_aedt": {
+      "uid": "staff_aedt",
+      "email": "aedt.staff@example.com",
+      "role": "staff",
+      "userType": "staff",
+      "department": "AEDT",
+      "fullName": "AEDT Staff",
+      "createdAt": 1732444805
+    },
+    "student_alpha": {
+      "uid": "student_alpha",
+      "email": "alpha.student@example.com",
+      "role": "student",
+      "userType": "student",
+      "department": "ICT",
+      "fullName": "Student Alpha",
+      "createdAt": 1732444806
+    },
+    "student_beta": {
+      "uid": "student_beta",
+      "email": "beta.student@example.com",
+      "role": "student",
+      "userType": "student",
+      "department": "Library",
+      "fullName": "Student Beta",
+      "createdAt": 1732444807
+    }
+  },
+  "queues": {},
+  "currentQueues": {
+    "ICT": {
+      "waitingCount": 0,
+      "servedCount": 0,
+      "activeQueue": false
+    },
+    "Admission Office": {
+      "waitingCount": 0,
+      "servedCount": 0,
+      "activeQueue": false
+    },
+    "Library": {
+      "waitingCount": 0,
+      "servedCount": 0,
+      "activeQueue": false
+    },
+    "AEDT": {
+      "waitingCount": 0,
+      "servedCount": 0,
+      "activeQueue": false
+    },
+    "Student Finance": {
+      "waitingCount": 0,
+      "servedCount": 0,
+      "activeQueue": false
+    }
+  },
+  "queueLimits": {
+    "ICT": {
+      "maxQueueLength": 50,
+      "maxPerStudent": 1,
+      "limit": 50
+    },
+    "Admission Office": {
+      "maxQueueLength": 50,
+      "maxPerStudent": 1,
+      "limit": 50
+    },
+    "Library": {
+      "maxQueueLength": 50,
+      "maxPerStudent": 1,
+      "limit": 50
+    },
+    "AEDT": {
+      "maxQueueLength": 50,
+      "maxPerStudent": 1,
+      "limit": 50
+    },
+    "Student Finance": {
+      "maxQueueLength": 50,
+      "maxPerStudent": 1,
+      "limit": 50
+    }
+  },
+  "queueSettings": {
+    "notificationsEnabled": true,
+    "allowMultipleQueues": false,
+    "ICT": {
+      "isPaused": false
+    },
+    "Admission Office": {
+      "isPaused": false
+    },
+    "Library": {
+      "isPaused": false
+    },
+    "AEDT": {
+      "isPaused": false
+    },
+    "Student Finance": {
+      "isPaused": false
+    }
+  },
+  "queueStats": {
+    "ICT": {
+      "servedToday": 0,
+      "pending": 0,
+      "rejected": 0
+    },
+    "Admission Office": {
+      "servedToday": 0,
+      "pending": 0,
+      "rejected": 0
+    },
+    "Library": {
+      "servedToday": 0,
+      "pending": 0,
+      "rejected": 0
+    },
+    "AEDT": {
+      "servedToday": 0,
+      "pending": 0,
+      "rejected": 0
+    },
+    "Student Finance": {
+      "servedToday": 0,
+      "pending": 0,
+      "rejected": 0
+    }
+  },
+  "queueHistory": {},
+  "chats": {},
+  "rejected": {},
+  "student_achievements": {},
+  "reports": {},
+  "systemStatus": {
+    "ICT": {
+      "isActive": true,
+      "isOpen": true
+    },
+    "Admission Office": {
+      "isActive": true,
+      "isOpen": true
+    },
+    "Library": {
+      "isActive": true,
+      "isOpen": true
+    },
+    "AEDT": {
+      "isActive": true,
+      "isOpen": true
+    },
+    "Student Finance": {
+      "isActive": true,
+      "isOpen": true
+    }
+  },
+  "admissionNumbers": {},
+  "staffNumbers": {}
+}
+

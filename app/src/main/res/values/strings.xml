@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Firebase config -->
+    <string name="firebase_database_url" translatable="false">https://digital-queue-management-5bd74-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">879446803295</string>
+    <string name="google_api_key" translatable="false">AIzaSyCtOTeBFn0ASGejAlkz4tRkTrIfbCJTbcc</string>
+    <string name="google_app_id" translatable="false">1:879446803295:android:57fab12773069679d06cea</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCtOTeBFn0ASGejAlkz4tRkTrIfbCJTbcc</string>
+    <string name="google_storage_bucket" translatable="false">digital-queue-management-5bd74.firebasestorage.app</string>
+    <string name="project_id" translatable="false">digital-queue-management-5bd74</string>
+
+    <!-- Normal app strings -->
+    <string name="app_name">WaitSmart</string>
+    <string name="login_to_waitsmart">Login To WaitSmart</string>
+    <string name="signup_text">Sign Up</string>
+    <string name="university_branding">Umma University Digital Queue Management System</string>
+    
+    <!-- Form Labels -->
+    <string name="admission_number_label">Admission Number</string>
+    <string name="staff_number_label">Staff Number</string>
+    <string name="admission_number_hint">Enter Admission Number</string>
+    <string name="staff_number_hint">Enter Staff Number</string>
+    
+    <!-- Signup Form Text -->
+    <string name="signup_subtitle">Create your account</string>
+    <string name="switch_to_staff">Not a student? Sign up as staff</string>
+    <string name="switch_to_student">Not a staff? Sign up as student</string>
+    <string name="verify_email_title">We sent you a verification email</string>
+    <string name="verify_email_message">We sent a verification email to %1$s. Please verify and then login.</string>
+    <string name="verify_email_generic_message">We sent you a verification email. Please verify and then login.</string>
+    <string name="verify_email_description">Email sent to your inbox</string>
+    <string name="verify_email_resend">↻ Resend verification email</string>
+    <string name="verify_email_confirm">✓ I have verified</string>
+
+    <!-- Spinner arrays -->
+    <string-array name="user_types">
+        <item>Student</item>
+        <item>Staff</item>
+    </string-array>
+
+    <string-array name="departments">
+        <item>AEDT</item>
+        <item>ICT</item>
+        <item>Student Finance</item>
+        <item>Library</item>
+        <item>Admission Office</item>
+    </string-array>
+</resources>
